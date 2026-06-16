@@ -1,8 +1,14 @@
+[![Working Software Conference 2026](https://img.shields.io/badge/Working_Software-Conference_2026-E8973A?style=for-the-badge)](https://www.agilemovement.it/workingsoftware/)
+
 # Come il mutation testing mi ha fatto capire che la suite stava mentendo
 
 Slide e demo del talk presentato alla **Working Software Conference 2026** — Francesco Montelli.
 
 > La coverage ti dice se il codice viene *eseguito*. Il mutation score ti dice se i test *funzionano*. Sono due domande diverse.
+
+## Evento
+
+**[Working Software Conference 2026](https://www.agilemovement.it/workingsoftware/)** — la pagina ufficiale della conferenza.
 
 ## Contenuto
 
